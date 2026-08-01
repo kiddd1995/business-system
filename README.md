@@ -1,6 +1,6 @@
 # 業務制度 Business System
 
-行動辦公室 > 業務中心底下的獨立功能網站。
+行動辦公室 > 業務中心底下的獨立功能網站。此版本為「業務制度｜制度優勢說明」長頁網站。
 
 預計部署網址：
 
@@ -19,7 +19,7 @@ npm install
 本專案已設定：
 
 - Vite base path：`/business-system/`
-- Hash route：避免 GitHub Pages 重新整理分類頁時壞掉
+- 單頁長頁設計，部署於 `/business-system/`
 - GitHub Pages Actions workflow：`.github/workflows/deploy.yml`
 
 ## 本機測試
